@@ -165,9 +165,9 @@ me.say_hello()
 
 ---
 
-## 📊 Featured Data Analytics Projects
- 
- <div align="center">
+ ## 📊 Featured Data Analytics Projects
+
+<div align="center">
 
 <table width="100%">
 <thead>
@@ -180,6 +180,37 @@ me.say_hello()
 </thead>
 
 <tbody>
+
+<!-- Global Talent & Job Market Intelligence -->
+
+<tr>
+<td align="center">
+<strong>🌍 Global Talent</strong><br>
+<sub>Global Job Market Intelligence</sub>
+</td>
+
+<td>
+<sub>
+Interactive Power BI project exploring global job market trends, hiring demand across countries and job roles, in-demand technical skills, salary patterns, and emerging skill trends. Focused on transforming job market data into actionable insights through data modeling, KPI development, and interactive dashboards.
+</sub>
+</td>
+
+<td align="center">
+<sub>
+<code>Power BI</code>
+<code>DAX</code>
+<code>Power Query</code>
+<code>Data Modeling</code>
+<code>Data Analysis</code>
+</sub>
+</td>
+
+<td align="center">
+<a href="https://github.com/MohammedHamza224/Global-Talent-Job-Market-Intelligence">
+<sub>🌍 Repository</sub>
+</a>
+</td>
+</tr>
 
 <!-- Bunyan -->
 
@@ -207,11 +238,9 @@ Full-stack construction management system designed to streamline contracting ope
 </td>
 
 <td align="center">
-
 <a href="https://github.com/MohammedHamza224/Bunyan">
 <sub>🏗️ Repository</sub>
 </a>
-
 </td>
 </tr>
 
@@ -241,17 +270,13 @@ Full-stack supply chain management and business intelligence system covering sup
 </td>
 
 <td align="center">
-
 <a href="https://github.com/MohammedHamza224/Supplyra-ERP">
 <sub>📦 Repository</sub>
 </a>
-
 <br>
-
 <a href="https://lnkd.in/dUhDW5pS">
 <sub>🚀 Live Demo</sub>
 </a>
-
 </td>
 </tr>
 
@@ -279,17 +304,13 @@ Full-stack restaurant management system covering POS, inventory, orders, custome
 </td>
 
 <td align="center">
-
 <a href="https://github.com/MohammedHamza224/RetoFlow-ERP">
 <sub>📦 Repository</sub>
 </a>
-
 <br>
-
 <a href="https://reto-flow-erp.vercel.app/">
 <sub>🚀 Live Demo</sub>
 </a>
-
 </td>
 </tr>
 
@@ -316,11 +337,9 @@ Workforce analytics focused on employee attrition, retention, workforce trends, 
 </td>
 
 <td align="center">
-
 <a href="https://github.com/MohammedHamza224/HR-Analytics-Dashboard-Power-BI">
 <sub>🔗 Repository</sub>
 </a>
-
 </td>
 </tr>
 
@@ -347,11 +366,9 @@ Interactive analysis of sales, revenue, products, transactions, and customer beh
 </td>
 
 <td align="center">
-
 <a href="https://github.com/MohammedHamza224/Coffee-Shop-Sales-Analysis-Dashboard-Power-BI">
 <sub>🔗 Repository</sub>
 </a>
-
 </td>
 </tr>
 
@@ -378,11 +395,9 @@ Executive dashboard covering vehicle sales, revenue, trends, and business KPIs.
 </td>
 
 <td align="center">
-
 <a href="https://github.com/MohammedHamza224/Car-Sales-Analysis-Dashboard">
 <sub>🔗 Repository</sub>
 </a>
-
 </td>
 </tr>
 
@@ -408,11 +423,9 @@ Healthcare analytics covering patient flow, hospital operations, and performance
 </td>
 
 <td align="center">
-
 <a href="https://github.com/MohammedHamza224/Hospital-Performance-Dashboard">
 <sub>🔗 Repository</sub>
 </a>
-
 </td>
 </tr>
 
@@ -440,11 +453,9 @@ Exploratory analysis of global trends, geographic patterns, and attack character
 </td>
 
 <td align="center">
-
 <a href="https://github.com/MohammedHamza224/Data-Analysis-for-Global-Terrorism">
 <sub>🔗 Repository</sub>
 </a>
-
 </td>
 </tr>
 
@@ -471,11 +482,9 @@ Medical data exploration focused on patterns, relationships, distributions, and 
 </td>
 
 <td align="center">
-
 <a href="https://github.com/MohammedHamza224/-Bone-Marrow-Cancer-Analysis">
 <sub>🔗 Repository</sub>
 </a>
-
 </td>
 </tr>
 
@@ -489,7 +498,6 @@ Medical data exploration focused on patterns, relationships, distributions, and 
 </a>
 
 </div>
-
 
 ## 🛠️ Tech Stack
 
